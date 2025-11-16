@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Base.Theme.MoithutiELearningMobilePlatform"
+        tools:targetApi="31">
+        <activity
+            android:name=".QuizHome"
+            android:exported="false" />
+        <activity
+            android:name=".chem.ChemL4"
+            android:exported="false" />
+        <activity
+            android:name=".chem.ChemL1$ChemL4"
+            android:exported="false" />
+        <activity
+            android:name=".bio.BioL4"
+            android:exported="false" />
+        <activity
+            android:name=".ResultView"
+            android:exported="false" />
+        <activity
+            android:name=".QuizQuestionsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".QuizzesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".chem.ChemL3"
+            android:exported="false"
+            android:label="@string/title_activity_chem_l3"
+            android:theme="@style/Theme.MoithutiELearningMobilePlatform" />
+        <activity
+            android:name=".chem.ChemL2"
+            android:exported="false" />
+        <activity
+            android:name=".chem.ChemL1"
+            android:exported="false" />
+        <activity
+            android:name=".eng.EngL3"
+            android:exported="false" />
+        <activity
+            android:name=".eng.EngL2"
+            android:exported="false" />
+        <activity
+            android:name=".eng.EngL1"
+            android:exported="false" />
+        <activity
+            android:name=".math.MathL3"
+            android:exported="false" />
+        <activity
+            android:name=".math.MathL2"
+            android:exported="false" />
+        <activity
+            android:name=".math.MathL1"
+            android:exported="false" />
+        <activity
+            android:name=".bio.BioL3"
+            android:exported="false" />
+        <activity
+            android:name=".bio.BioL2"
+            android:exported="false" />
+        <activity
+            android:name=".bio.BioL1"
+            android:exported="false" />
+        <activity
+            android:name=".phys.PhysL3"
+            android:exported="false" />
+        <activity
+            android:name=".phys.PhysL2"
+            android:exported="false" />
+        <activity
+            android:name=".phys.PhysL1"
+            android:exported="false" />
+        <activity
+            android:name=".PhysicsUnitActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LessonsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SignupActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StudentDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

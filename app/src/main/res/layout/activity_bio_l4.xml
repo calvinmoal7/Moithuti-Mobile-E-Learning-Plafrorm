@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="false"
+    android:orientation="vertical"
+    android:scrollbarSize="5dp"
+    android:background="#5390d9"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lesson 3: Cell Structure and Function"
+            android:textSize="35sp"
+            android:textStyle="bold"
+            android:padding="16dp"
+            android:textColor="@color/white"/>
+
+        <Button
+            android:id="@+id/back_button"
+            android:layout_width="250dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:text="Back To Lesson Select"
+            android:textSize="18sp"
+            app:cornerRadius="30dp"
+            android:layout_marginLeft="67dp"
+            android:backgroundTint="#ff006e"/>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="8dp">
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+
+
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Section 1: Prokaryotic and Eukaryotic Cells"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:padding="16dp" />
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp"
+                    android:text="
+
+All cells share four common components: \n\n1) a plasma membrane, an outer covering that separates the cell's interior from its surrounding environment; \n\n2) cytoplasm, consisting of a jelly-like region within the cell in which other cellular components are found; \n\n3) DNA, the genetic material of the cell; \n\n4) ribosomes, particles that synthesize proteins.
+Cells fall into one of two broad categories: prokaryotic and eukaryotic.\n\n
+Prokaryotic cells are simple, single-celled (unicellular) organisms that lack a nucleus, or any other membrane-bound organelle.\n\n
+Prokaryotic DNA is found in the central part of the cell: a darkened region called the nucleoid.\n\n
+Eukaryotic cells are cells that have a membrane-bound nucleus and other membrane-bound compartments or sacs, called organelles, which have specialized functions.\n\n
+Eukaryotic cells are typically larger than prokaryotic cells, have a true nucleus (meaning its DNA is surrounded by a membrane), and have other membrane-bound organelles.\n\n
+Examples of prokaryotic organisms include bacteria and archaea, while examples of eukaryotic organisms include animals, plants, fungi, and protists.
+" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Figure 1. Comparison between prokaryotic and eukaryotic cells"
+                    android:textSize="19sp"
+                    android:textStyle="italic"
+                    android:textColor="#40916c"
+                    android:padding="16dp" />
+
+                <ImageView
+                    android:layout_width="match_parent"
+
+                    android:layout_height="250dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/proandeu" />
+
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="8dp">
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+
+
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Section 2: Eukaryotic Cell Structure"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:padding="16dp" />
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="
+Eukaryotic cells have a more complex structure than do prokaryotic cells.
+Organelles allow for various functions to occur in the cell at the same time.\n\n
+The plasma membrane separates the cell from the external environment and controls the passage of organic molecules, ions, water, oxygen, and wastes into and out of the cell.\n\n
+The cytoplasm provides structure to the cell, is the site of many metabolic reactions, and is the medium in which organelles are found.\n\n
+The nucleus is a cell organelle that houses DNA and directs the synthesis of ribosomes and proteins.\n\n
+Ri0bosomes are particles that synthesize proteins.
+Mitochondria are organelles that are responsible for generating most of the ATP (adenosine triphosphate), which is used as a source of energy for the cell.\n\n
+Chloroplasts are organelles found in plant cells that are responsible for photosynthesis.\n\n
+The endoplasmic reticulum is a network of membranes that is involved in protein synthesis and lipid metabolism.\n\n
+The Golgi apparatus is a stack of membranes that modifies, sorts, and packages proteins and lipids for storage or transport out of the cell.\n\n
+Lysosomes are organelles that contain digestive enzymes and are involved in breaking down and recycling cellular waste."
+                    android:padding="16dp" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="8dp">
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Section 3: Cell Membrane"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:padding="16dp" />
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="
+The cell membrane is a thin, flexible barrier that surrounds the cell and separates the internal environment of the cell from the external environment.\n\n
+The cell membrane is composed of a phospholipid bilayer, which consists of two layers of phospholipid molecules.\n\n
+The hydrophilic (water-loving) heads of the phospholipids face outward, while the hydrophobic (water-fearing) tails face inward.\n\n
+The cell membrane also contains proteins, which are embedded in the phospholipid bilayer and serve a variety of functions, such as transport of molecules across the membrane and cell signaling.\n\n
+The cell membrane is selectively permeable, meaning that it allows certain molecules to pass through while preventing others from passing through. "
+
+                    android:textStyle=""
+                    android:padding="16dp" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+</ScrollView>

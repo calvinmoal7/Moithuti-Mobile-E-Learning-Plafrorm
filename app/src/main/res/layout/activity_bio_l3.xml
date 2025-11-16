@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="false"
+    android:orientation="vertical"
+    android:scrollbarSize="5dp"
+    android:background="#5390d9"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lesson 2: Genetics and Heredity"
+            android:textSize="35sp"
+            android:textStyle="bold"
+            android:padding="16dp"
+            android:textColor="@color/white"/>
+
+        <Button
+            android:id="@+id/back_button"
+            android:layout_width="250dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:text="Back To Lesson Select"
+            android:textSize="18sp"
+            app:cornerRadius="30dp"
+            android:layout_marginLeft="67dp"
+            android:backgroundTint="#ff006e"/>
+
+
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="8dp">
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+
+
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Section 1\n\nMendelian Genetics"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:padding="16dp" />
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="
+Mendelian genetics is the study of how traits are inherited and expressed in offspring, based on the work of Gregor Mendel and his experiments with pea plants.
+Mendel's experiments involved the study of seven different features in pea plants, including height, flower color, seed color, and seed shape.\n\n
+Mendel established pea lines with two different forms of a feature, such as tall vs. short height, and grew these lines for generations until they were pure-breeding (always produced offspring identical to the parent).\n
+Mendel then bred the pure-breeding parent plants with different forms of a characteristic, such as violet and white flowers, and observed how the traits were inherited. \n\n
+Mendel found that the features were inherited independently: one feature, such as plant height, did not influence inheritance of other features,\n\n such as flower color or seed shape.
+Mendel presented the results of his experiments with nearly 30,000 pea plants to the local Natural History Society in 1865, and proposed a model of inheritance in which parents pass along “heritable factors, which we now call genes. \n\n They determine the traits of the offspring. The significance of Mendel's work in the field of genetics is that it established the basic principles of heredity and laid the foundation for modern genetics.\n\n
+The historical and cultural contexts of Mendelian genetics include the scientific and social developments of the 19th century, such as the rise of experimental science and the influence of Darwin's theory of evolution."
+                    android:padding="16dp" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="8dp">
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+
+
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Section 2: Dominant and Recessive Traits"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:padding="16dp" />
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="
+Dominant and recessive traits are inherited and expressed differently.
+Dominant traits are those that are expressed when an individual has one or two copies of the dominant allele, while recessive traits are only expressed when an individual has two copies of the recessive allele.\n
+\n
+For example, in pea plants, the allele for yellow seed color is dominant over the allele for green seed color. If an individual has one or two copies of the yellow allele, they will have yellow seeds. \n\n If an individual has two copies of the green allele, they will have green seeds.
+Dominant.\n\n Recessive traits can be used in fields such as medicine and agriculture to selectively breed organisms with desired traits.
+There are ethical considerations surrounding genetic testing and counseling, such as privacy and consent."
+                    android:padding="16dp" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="8dp">
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+
+
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Section 3: Punnett Squares and Probability"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:padding="16dp" />
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="
+Punnett squares are used to predict the probability of offspring inheriting certain traits.
+Punnett squares are a visual representation of the possible combinations of alleles from two parents.\n\n
+For example, if one parent has two copies of the dominant allele for yellow seed color (YY) and the other parent has two copies of the recessive allele for green seed color (yy), the offspring will all have one copy of the dominant allele and one copy of the recessive allele (Yy).\n\n
+The limitations and assumptions of Punnett squares include the assumption that the traits are controlled by a single gene and that the genes are not linked.\n\n
+Punnett squares can be used in fields such as animal breeding and conservation to selectively breed organisms with desired traits."
+                    android:padding="16dp" />
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Figure 1. Punnett Square of fur color in the offspring of a dark brown mouse and a medium brown mouse."
+                    android:textSize="19sp"
+                    android:textStyle="italic"
+                    android:textColor="#40916c"
+                    android:padding="16dp" />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="450dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/punnettsquare" />
+
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Figure 2. Tracing gametes from parents to offspring."
+                    android:textSize="19sp"
+                    android:textStyle="italic"
+                    android:textColor="#40916c"
+                    android:padding="16dp" />
+
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="450dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/showgametes" />
+
+
+
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="8dp">
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+
+
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Section 4: Genetic Disorders"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:padding="16dp" />
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="
+Genetic disorders are inherited and expressed in offspring.
+Genetic disorders can be caused by mutations in a single gene or by the interaction of multiple genes and environmental factors.\n\n
+For example, sickle cell anemia is caused by a mutation in the gene that codes for hemoglobin, while cystic fibrosis is caused by mutations in the gene that codes for the cystic fibrosis transmembrane conductance regulator (CFTR) protein.\n\n
+Genetic disorders can be treated with medications, gene therapy, or other interventions, depending on the specific disorder and its severity.\n\n
+The ethical considerations surrounding genetic research and therapy include issues of privacy, informed consent, and potential discrimination.
+Genetic counseling can help individuals and families understand the risks and implications of genetic disorders and make informed decisions about testing and treatment."
+                    android:padding="16dp" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+</ScrollView>

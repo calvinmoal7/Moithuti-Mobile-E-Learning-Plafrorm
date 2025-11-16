@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="false"
+    android:orientation="vertical"
+    android:scrollbarSize="5dp"
+    android:background="#5390d9"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lesson 1: Evolution and Natural Selection"
+            android:textSize="35sp"
+            android:textStyle="bold"
+            android:padding="16dp"
+            android:textColor="@color/white"/>
+
+
+        <Button
+            android:id="@+id/back_button"
+            android:layout_width="250dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:text="Back To Lesson Select"
+            android:textSize="18sp"
+            app:cornerRadius="30dp"
+            android:layout_marginLeft="67dp"
+            android:backgroundTint="#ff006e"/>
+
+
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="8dp">
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+
+
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Section 1: Introduction"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:padding="16dp" />
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Evolution is the process by which species change over time. Natural selection is the mechanism by which evolution occurs. In this lesson, we will explore the basics of evolution and natural selection."
+                    android:padding="16dp" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="8dp">
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+
+
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Section 2: Evolution"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:padding="16dp" />
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Evidence for Evolution
+There is a wealth of evidence that supports the theory of evolution. We will explore the different types of evidence, including fossil records, comparative anatomy, and molecular biology.
+Mechanisms of Evolution
+There are several mechanisms by which evolution occurs, including natural selection, genetic drift, and gene flow. We will explore each of these mechanisms in detail.
+Human Evolution
+Humans are a product of evolution, and our evolutionary history is fascinating. We will explore the evolution of humans, including the different hominid species that have existed, and the evidence for human evolution."
+                    android:padding="16dp" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="8dp">
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+
+
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Section 3:\nDiagram Illustrating The Evolution of Fauna "
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:padding="16dp" />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="371dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/evolution1" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+</ScrollView>
